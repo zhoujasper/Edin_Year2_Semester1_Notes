@@ -29,15 +29,6 @@ This repository contains PDF/Word notes prepared for quick revision and future r
 └── README.md
 ```
 
-## Naming convention
-
-Files are named using the pattern:
-
-```text
-<Course> Note - Jasper Zhou.<ext>
-<Course> Note - Version YYYY-MM-DD - Jasper Zhou.<ext>
-```
-
 ## Disclaimer
 
 These are personal study notes and may contain mistakes, omissions, or non-standard explanations. They are **not official University of Edinburgh course materials**. Please use them as supplementary revision material only.
